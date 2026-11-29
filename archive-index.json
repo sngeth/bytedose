@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T15:55:40.931Z",
+  "lastUpdated": "2026-11-29T15:58:17.086Z",
   "articles": [
+    {
+      "date": "2026-11-29",
+      "article": {
+        "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
+        "authors": "Zhi Zheng, Xincheng Xie, Avery Gump et al.",
+        "published": "2026-11-25T17:26:36Z",
+        "url": "https://arxiv.org/abs/2611.34754v1"
+      }
+    },
     {
       "date": "2026-11-28",
       "article": {
