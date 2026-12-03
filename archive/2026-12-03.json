@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-03",
+  "article": {
+    "id": "2612.04126v1",
+    "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
+    "summary": "In software development, similar apps often encounter similar bugs due to shared functionalities and implementation methods. However, current automated GUI testing methods mainly focus on generating test scripts to cover more pages by analyzing the internal structure of the app, without targeted exploration of paths that may trigger bugs, resulting in low efficiency in bug discovery. Considering that a large number of bug reports on open source platforms can provide external knowledge for testing, this paper proposes BugHunter, a novel bug-aware automated GUI testing approach that generates exploration paths guided by bug reports from similar apps, utilizing a combination of Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). Instead of focusing solely on coverage, BugHunter dynamically adapts the testing process to target bug paths, thereby increasing bug detection efficiency. BugHunter first builds a high-quality bug knowledge base from historical bug reports. Then it retrieves relevant reports from this large bug knowledge base using a two-stage retrieval process, and generates test paths based on similar apps' bug reports. BugHunter also introduces a local and global path-planning mechanism to handle differences in functionality and UI design across apps, and the ambiguous behavior or missing steps in the online bug reports. We evaluate BugHunter on 121 bugs across 71 apps and compare its performance against 16 state-of-the-art baselines. BugHunter achieves 60% improvement in bug detection over the best baseline, with comparable or higher coverage against the baselines. Furthermore, BugHunter successfully detects 49 new crash bugs in real-world apps from Google Play, with 33 bugs fixed, 9 confirmed, and 7 pending feedback.",
+    "authors": "Mengzhuo Chen, Zhe Liu, Chunyang Chen et al.",
+    "published": "2026-12-02T16:35:06Z",
+    "categories": [
+      "cs.SE"
+    ],
+    "url": "https://arxiv.org/abs/2612.04126v1",
+    "score": 22
+  },
+  "alternates": [
+    {
+      "id": "2612.04351v1",
+      "title": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
+      "summary": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve individual stars with multiphysics are required. Leveraging exascale systems, we present PHEASANT: star-by-star MW Galaxy simulations including physics across multiple spatiotemporal scales with up to 5.4 trillion particles, $\\sim$10,000 times more particles than the state-of-the-art. On Aurora, our code processes 144 billion particles per second using 60,236 GPUs, approximately three times the throughput of a state-of-the-art $N$-body/smoothed particle hydrodynamics simulation, while its gravitational interaction kernel achieved 976~PFLOP/s in FP32. The code is highly portable, achieving 101 billion and 135 billion particles processed per second with 37,908 GPUs on OLCF Frontier and 20,736 GPUs on JSC JUPITER, respectively, while maintaining high kernel performance across Intel, AMD, and NVIDIA GPUs.",
+      "authors": "Keiya Hirashima, Naoto Harada, Takayuki R. Saitoh et al.",
+      "published": "2026-12-02T18:59:18Z",
+      "categories": [
+        "astro-ph.GA",
+        "cs.CE",
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.04351v1",
+      "score": 21
+    },
+    {
+      "id": "2612.04337v1",
+      "title": "Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background",
+      "summary": "Although Type Ia Supernova (SN Ia) are widely used as standard candles, the nature of their progenitors remains unclear. The progenitor channel guides the delay-time distribution (DTD), a key probe into these systems. We present a complementary approach to SN Ia rate measurement methods, based on nucleosynthesis signatures in the MeV background to constrain the nature of DTD. These signatures result from escaping $γ$-ray line emission produced in the decay of $^{56}$Ni during the explosion. The photons are modified by the star formation history, the cosmology, and the DTD, imprinting edge-like features in the SN Ia background. The onset of edges in the background spectrum aligns with the energies of the $γ$-ray emission lines. Further, we perform comprehensive modeling of key input parameters and demonstrate their impact on the background spectrum. For a power-law DTD model that captures a wide range of delays, we find that edge-like features retain higher spectral contrast and sharpness in populations dominated by longer delays than in those dominated by shorter delays, due to reduced low-redshift cosmological smearing. The sensitivity of these signatures to the DTD slope can serve as an auxiliary method for constraining progenitor properties. We simulate these edges as would be observed by the Compton Spectrometer and Imager mission. The simulation indicates that the predicted signal is suppressed by the instrumental background, making it challenging to deconvolve the edge-like features. Finally, we discuss the requirements for a next-generation detector to extract these signatures and elucidate the physics of SN Ia progenitors.",
+      "authors": "Nikita S. Khatiya, Dhruv S. Bal, Dieter H. Hartmann et al.",
+      "published": "2026-12-02T18:55:05Z",
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.04337v1",
+      "score": 21
+    },
+    {
+      "id": "2612.04257v1",
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "summary": "Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds rather than hours would enable engineers to accelerate this development cycle by orders of magnitude. We introduce \\emph{Crashtral}, the first foundation model for frontal full-vehicle crash simulation. It generalizes across vehicles and across their variations in shape, materials, and part thicknesses. As with large language models, this generalization is unlocked by data and scale. We train on the largest crash dataset to date, with 55k simulations (40k for pretraining), and find that generalization emerges as the model grows: with enough capacity, a single Crashtral model outperforms per-vehicle specialists at equal compute. Crashtral is based on the \\emph{Armadillo} architecture, a novel multi-scale transformer using geodesic patches, which advances the accuracy--compute Pareto frontier beyond previous state-of-the-art architectures. In industrial settings, AI models are limited by data. Each new vehicle or mesh resolution requires new simulations to train on. On meshes ten times finer than in pretraining, close to industrial fidelity, fine-tuning Crashtral reaches 3\\% relative error with $18\\times$ fewer simulations than training from scratch. The more vehicle designs Crashtral is pretrained on, the more data-efficient fine-tuning becomes, opening a scalable path toward crash simulation models for industrial use.",
+      "authors": "Benjamin Holzschuh, Cristiana Diaconu, Yann Dreze et al.",
+      "published": "2026-12-02T18:02:05Z",
+      "categories": [
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.04257v1",
+      "score": 20
+    },
+    {
+      "id": "2612.04361v1",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load support. Experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two Unitree G1 humanoids, demonstrate the effectiveness of EgoCo without external tracking.",
+      "authors": "Qixin Xiao, Zhengjie Xu, Ye Li et al.",
+      "published": "2026-12-02T18:59:55Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.04361v1",
+      "score": 19
+    }
+  ]
+}
