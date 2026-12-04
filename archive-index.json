@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-03T08:36:35.129Z",
+  "lastUpdated": "2026-12-04T15:36:47.317Z",
   "articles": [
+    {
+      "date": "2026-12-04",
+      "article": {
+        "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+        "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
+        "published": "2026-12-03T17:48:01Z",
+        "url": "https://arxiv.org/abs/2612.06161v1"
+      }
+    },
     {
       "date": "2026-12-03",
       "article": {
