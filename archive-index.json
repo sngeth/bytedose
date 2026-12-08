@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T20:26:53.119Z",
+  "lastUpdated": "2026-12-08T19:15:22.427Z",
   "articles": [
+    {
+      "date": "2026-12-08",
+      "article": {
+        "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
+        "authors": "Yulong Ao, Qingliang Zhang, Weitao Li et al.",
+        "published": "2026-12-07T16:30:40Z",
+        "url": "https://arxiv.org/abs/2612.11421v1"
+      }
+    },
     {
       "date": "2026-12-07",
       "article": {
