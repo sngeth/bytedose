@@ -1,70 +1,70 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "article": {
-    "id": "2612.11421v1",
-    "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-    "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to shorten step time. Disconnected workload, framework, and hardware measurements further hide whether slowdowns stem from load skew, execution stalls, or hardware faults. Existing tools sit at two extremes: kernel tracers are too heavy for continuous production use and lack end-to-end dependency context, whereas coarse stage-level models miss fine-grained overlap. We present MGraph, a system unifying lightweight runtime observability with multi-level dependency-graph modeling. Exploiting the static schedule of synchronous training, MGraph compiles job configurations and framework semantics into an all-rank dependency graph (PipelineIR and OperationIR). At runtime, it collects workload metrics, operation traces, kernel and call-stack traces (KernelIR), and hardware telemetry, aligning them onto the graph via semantic identities, submission order, and a shared clock. A single critical-path timing model separates execution time, host launch delays, and wait delays for bottleneck observation, root-cause diagnosis, and what-if simulation. Deployed in production training and daily development, MGraph has guided optimizations raising per-GPU effective TFLOPs by over 15% cumulatively, while pre-deployment simulation correctly predicts whether each change helps in all five evaluated comparisons. In two live production slowdowns, diagnosis isolates each fault to one machine, distinguishing GPU clock throttling from host-side interrupt stalls. With symmetric-rank pattern reuse, MGraph compiles 100K-GPU graphs in 41.8 s using 7.4 MB. In production runs, sampling every 20 steps adds under 0.1% overhead, and on-demand binding keeps single-step diagnosis to tens of seconds.",
-    "authors": "Yulong Ao, Qingliang Zhang, Weitao Li et al.",
-    "published": "2026-12-07T16:30:40Z",
+    "id": "2612.13678v1",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+    "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
+    "published": "2026-12-08T18:55:21Z",
     "categories": [
+      "cs.CV",
       "cs.AI",
-      "cs.DC",
-      "cs.PF"
+      "cs.GR"
     ],
-    "url": "https://arxiv.org/abs/2612.11421v1",
-    "score": 44
+    "url": "https://arxiv.org/abs/2612.13678v1",
+    "score": 28
   },
   "alternates": [
     {
-      "id": "2612.11425v1",
-      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-      "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and audiences can control live. We introduce Code2LiveDeck for live HTML presentation generation, transforming natural language requests into self-contained, browser-executable decks satisfying both visual and runtime behavioral requirements. However, frontier models often omit requested runtime behaviors in their initial outputs, while authoring trajectories that capture inspection and revision with browser feedback remain scarce. We propose LiveDeck, an agentic framework that collects complete authoring trajectories with browser feedback to build LiveDeck-SFT-8k. These trajectories enable supervised fine-tuning of a compact 9B open-weight model to learn generation, revision, and progression. To reduce repeated inspection and revision in code-driven visual authoring, we further employ on-policy self-distillation (OPSD) to distill stage-end revision knowledge into earlier authoring decisions. We also introduce LiveDeckBench, which evaluates runtime animations and user-triggered interactions through live browser execution and multiplicatively combines static and dynamic quality. Experiments reveal a substantial gap between static appearance and runtime behavior across leading LLMs. With OPSD, our 9B model uses 16.1% fewer authoring turns than SFT and also improves its Total score from 50.3 to 54.5. The project page is available at https://ruize-ma.github.io/Code2LiveDeck/.",
-      "authors": "Ruize Ma, Haosheng Zuo, Mingyu Pei et al.",
-      "published": "2026-12-07T16:32:26Z",
+      "id": "2612.13633v1",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.",
+      "authors": "Derda Kaymak, Bing Liu",
+      "published": "2026-12-08T18:23:03Z",
       "categories": [
+        "cs.LG",
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.11425v1",
-      "score": 28
-    },
-    {
-      "id": "2612.11649v1",
-      "title": "The Case for Synthesizing Dataset-Specific Indexes",
-      "summary": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: can we automatically synthesize an entire index implementation tailored to an individual dataset? We present Syndex: a system that synthesizes and optimizes dataset-specific read-only indexes for lower-bound queries over sorted data. Syndex guarantees the functional correctness of its generated indexes through either a lightweight runtime correctness check with a trusted fallback, or automated formal verification of the synthesized code. Our evaluation on real-world integer and string datasets shows that Syndex indexes achieve geomean lookup speedups of 1.40x and 1.86x, respectively, over human-designed indexes that use comparable amounts of space.",
-      "authors": "Geoffrey X. Yu, Ryan Marcus, Tim Kraska",
-      "published": "2026-12-07T18:39:25Z",
-      "categories": [
-        "cs.DB"
-      ],
-      "url": "https://arxiv.org/abs/2612.11649v1",
+      "url": "https://arxiv.org/abs/2612.13633v1",
       "score": 26
     },
     {
-      "id": "2612.11667v1",
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about disclosure about as cheap to test as a ratio. SWELL distills an LLM's judgment on a small passage sample into a lightweight classifier over frozen embeddings, which then propagates that judgment across the disclosure corpus and subsequent filings without further LLM inference. An equity research team has used SWELL on S&amp;P500 annual filings since December 2025, as a screening instrument and as a source of findings; each characteristic is validated against conventional factor exposures, temporal persistence, and external market sensitivities before promotion. Against an exhaustive LLM reading of every passage on sixteen intents, the distilled classifier is the closest of the methods with no recurring cost on fifteen; across the production library it exceeds embedding retrieval on 91% of intents (61 of 67) under company-grouped cross-validation. The characteristics are persistent, and about half of their variance lies outside standard style and sector factors. We describe the system, the governance controls the pilot surfaced, and the work that remains before broader deployment.",
-      "authors": "Olivier Gandouet, Paul Kelendji, Armelle Jezequel et al.",
-      "published": "2026-12-07T18:48:05Z",
+      "id": "2612.13645v1",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
+      "published": "2026-12-08T18:28:55Z",
       "categories": [
-        "cs.AI"
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
       ],
-      "url": "https://arxiv.org/abs/2612.11667v1",
-      "score": 25
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "score": 23
     },
     {
-      "id": "2612.11675v1",
-      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
-      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating agent computation. We introduce HIVE (Hierarchical Intelligence via Emergence), an architecture for collectively adaptive language models in which a persistent probabilistic latent graph assimilates distributed experience and generates distinct SALM-style adaptations of individual observation and policy networks. The graph decouples the number of latent nodes from the number of agents and permits heterogeneous backbones, directed communication and shared uncertainty. We derive the unrestricted joint law and its independent first-order, fixed-connectivity and deterministic specializations, and develop Bayesian filtering, sequential importance sampling, variational learning and joint policy optimization. Shared graph uncertainty can induce action dependence even under conditionally independent policies. HIVE provides a framework for studying distributed memory, latent communication and collective adaptation. This is an architectural and mathematical preprint; empirical evaluation is ongoing.",
-      "authors": "Omer Haq",
-      "published": "2026-12-07T18:50:24Z",
+      "id": "2612.13607v1",
+      "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "summary": "Disaggregated LLM serving improves resource efficiency by separating prefill and decode, but requires transferring key/value (KV) cache tensors between workers, typically through the network stack. CXL shared memory can eliminate this transfer while enabling rack-scale prefix reuse, but current devices lack cross-host atomics and cache coherence. We present TraCT, a rack-scale LLM serving system that unifies KV cache handoff and prefix reuse in CXL shared memory. TraCT provides a two-tiered lock for inter-node mutual exclusion, a software-managed visibility protocol for non-coherent memory, and a shared object directory for pointer-free data structures. Implemented as a general-purpose CXL shared memory library and a vLLM external KV cache plugin, TraCT achieves 2.6x lower average TTFT, 3.0x lower P99 TTFT, and 1.9x higher goodput than LMCache at 100 concurrent sessions on a 1P1D ShareGPT workload. On an agentic workload with 16 concurrent sessions in a 2P2D setup, TraCT delivers 1.4x the request throughput of MooncakeStore, while reducing mean TTFT by a factor of 3.1. These results demonstrate that CXL shared memory is an efficient substrate for rack-scale KV cache sharing.",
+      "authors": "Dongha Yoon, Junesoo Kang, Younghoon Min et al.",
+      "published": "2026-12-08T18:01:46Z",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "stat.ML"
+        "cs.DC"
       ],
-      "url": "https://arxiv.org/abs/2612.11675v1",
-      "score": 23
+      "url": "https://arxiv.org/abs/2612.13607v1",
+      "score": 22
+    },
+    {
+      "id": "2612.13398v1",
+      "title": "Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand",
+      "summary": "Multi-robot systems are widely deployed across real-world automation applications, where efficient fleet coordination relies on predefined graph-structured roadmap networks. However, existing roadmap design methods largely depend on expert heuristics or graph-theoretic connectivity, with limited consideration of inter-robot motion interactions that induce congestion and constrain planning performance. Moreover, in lifelong fleet operation, neglecting spatiotemporally varying origin--destination (OD) demand misaligns static road capacity with shifting traffic flows, intensifying bottlenecks in busy regions. To address these challenges, we formulate a geometric optimization framework that models potential motion conflicts over motion primitives via an interference graph and embeds OD demand to prioritize high-load corridors. Under strict topology and kinematic constraints, we develop two complementary solvers that refine route geometry iteratively, targeting computational efficiency and solution quality, respectively. Industrial warehouse deployments confirm substantial reductions in motion conflicts and significant gains in system throughput.",
+      "authors": "Zhe Liu, Bo Cao, Hesheng Wang",
+      "published": "2026-12-08T15:48:46Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2612.13398v1",
+      "score": 22
     }
   ]
 }
