@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-09T21:57:54.478Z",
+  "lastUpdated": "2026-12-10T23:42:57.373Z",
   "articles": [
+    {
+      "date": "2026-12-10",
+      "article": {
+        "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+        "authors": "Jianjie Fang, Xin Zhang, Peizhi Tang et al.",
+        "published": "2026-12-09T17:04:13Z",
+        "url": "https://arxiv.org/abs/2612.15307v1"
+      }
+    },
     {
       "date": "2026-12-09",
       "article": {
