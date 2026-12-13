@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-12T22:52:51.875Z",
+  "lastUpdated": "2026-12-13T22:30:20.037Z",
   "articles": [
+    {
+      "date": "2026-12-13",
+      "article": {
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
+        "published": "2026-12-10T18:59:59Z",
+        "url": "https://arxiv.org/abs/2612.17347v1"
+      }
+    },
     {
       "date": "2026-12-12",
       "article": {
