@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-13T22:30:20.037Z",
+  "lastUpdated": "2026-12-15T03:05:26.345Z",
   "articles": [
+    {
+      "date": "2026-12-15",
+      "article": {
+        "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning",
+        "authors": "Jiahe Yan",
+        "published": "2026-12-12T23:45:04Z",
+        "url": "https://arxiv.org/abs/2612.20311v1"
+      }
+    },
     {
       "date": "2026-12-13",
       "article": {
