@@ -1,67 +1,68 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "article": {
-    "id": "2612.20311v1",
-    "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning",
-    "summary": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy closely reproduces the existing ByzFL framework's operator outputs and end-to-end training behavior across execution backends, while accelerating compute-intensive robust aggregation by up to 17.6x. ByzPy also supports distributed training and executes large-model workloads that exceed the memory capacity of ByzFL's monolithic implementation.",
-    "authors": "Jiahe Yan",
-    "published": "2026-12-12T23:45:04Z",
+    "id": "2612.23566v1",
+    "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+    "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how specialist analyses are combined. Existing methods either rely on predefined workflows, which limits their adaptability to dynamic market conditions, or employ flexible multi-agent frameworks that lack explicit financial collaboration logic. In this paper, inspired by how human financial teams reach daily decisions, we propose TradingTeam, a multi-agent trading system that jointly addresses external market dynamism and internal logic fidelity through dynamic multi-agent instantiation and programmatic orchestration over a financial intermediate representation (IR). Specifically, at each decision point, a meta agent first instantiates a team of specialists tailored to the current market state from a shared agent pool. An orchestration agent then generates an executable program in the financial IR, whose nodes interleave agent invocations with deterministic operator primitives that encode explicit financial aggregation logic. To keep pace with evolving market conditions, we further introduce a reflection agent that continually updates both the agent pool and the IR primitives based on prior decisions and subsequent market movements. In this way, TradingTeam enables a multi-agent system to emulate how a human financial team dynamically organizes specialists and coordinates their analyses to reach daily trading decisions. Experiments on five widely used trading benchmarks demonstrate that TradingTeam outperforms existing multi-agent trading systems, highlighting its potential for autonomous financial trading.",
+    "authors": "Shaolei Zhang, Shiqi Meng, Ju Fan",
+    "published": "2026-12-15T01:56:22Z",
     "categories": [
-      "cs.DC",
-      "cs.LG"
+      "cs.AI",
+      "cs.CL"
     ],
-    "url": "https://arxiv.org/abs/2612.20311v1",
-    "score": 32
+    "url": "https://arxiv.org/abs/2612.23566v1",
+    "score": 26
   },
   "alternates": [
     {
-      "id": "2612.20180v1",
-      "title": "PRISMA: Multivariate Anomaly Detection and Root-Cause Diagnosis for Open RAN",
-      "summary": "The transition to Open Radio Access Network (O-RAN) architectures introduces flexibility and programmability but also increases system complexity, making network diagnosis increasingly challenging. Accurate anomaly detection alone is not a complete solution: operators must know which network metrics are affected, when the anomaly unfolded, and what likely caused it, aspects that existing methods largely neglect. To address these challenges, we present PRISMA, a unified framework that bridges real-time anomaly detection with explainable diagnosis in O-RAN. PRISMA overcomes these limitations through three components. First, it employs a lightweight time-series encoder at the edge to learn accurate temporal representations for efficient anomaly detection. Second, it introduces telemetry-pruning mechanisms that localize anomalies across spatial and temporal dimensions by identifying responsible network metrics and abnormal intervals. Third, it uses this attributed telemetry as structured context to ground an off-the-shelf, cloud-hosted Large Language Model (LLM), guiding it to generate numerically faithful, evidence-grounded root-cause reports without domain-specific fine-tuning. We implement PRISMA in a real O-RAN testbed and evaluate it using public datasets and real anomalies. The results demonstrate that PRISMA achieves state-of-the-art detection performance (0.98 F1), transfers effectively to unseen wireless environments ($\\geq$0.92 F1), produces grounded and actionable root-cause-analysis reports, and requires low computational resources.",
-      "authors": "Ioannis Panitsas, Pranshav Gajjar, Emmanuel Ojo et al.",
-      "published": "2026-12-12T18:48:56Z",
+      "id": "2612.23640v1",
+      "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+      "summary": "Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens, rounds, model-call and execution time, and tool activity. We benchmark four reasoning-model conditions on Biomni Eval1-100 and CompBioBench-100. Eval1 accuracy ranges from 62% to 68% despite a 17-fold difference in mean main-model tokens, while CompBioBench shows wider variation in accuracy (39-78%), completion, and long-running execution. Trace analysis further shows that costly and incomplete trajectories account for a disproportionate share of resource use and differ in their execution mechanisms across task regimes. We also introduce TraceCoach, which derives reusable efficiency guidance from paired development traces for a frozen target model. TraceCoach shows the clearest resource reductions on Eval1-100, where it reduced main-model tokens by 31.8% with essentially unchanged accuracy (62% to 63%); on held-out CompBioBench, resource-use changes were favorable in point estimate but most intervals included zero, and accuracy differences in both evaluations were within statistical uncertainty. These results support trajectory-level resource accounting as a framework for evaluating and improving biomedical AI agent efficiency.",
+      "authors": "Zheren Zhu, Kento Tokuyama, Alisha Saboowala et al.",
+      "published": "2026-12-15T03:13:23Z",
       "categories": [
-        "cs.NI"
+        "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.20180v1",
-      "score": 25
+      "url": "https://arxiv.org/abs/2612.23640v1",
+      "score": 21
     },
     {
-      "id": "2612.20097v1",
-      "title": "Samanvaya: Word-Grouping for Indian Languages",
-      "summary": "The same linguistic and semantic content can take very different surface forms across Indian languages, especially between isolating, fusional and agglutinative languages. A unit expressed as one space-separated word in one language may span several words in another, which makes cross-lingual representation and comparison inconsistent. Prior work on tokenizer unfairness has largely measured token-count disparities. We argue that fair comparison requires a more linguistically grounded unit. Building on the Samanvaya interlingua framework, we refine the concept of semantically cohesive word grouping, in which orthographic tokens that function together as a single linguistic unit are joined on the basis of syntactic dependency, grammatical function and semantic unity rather than surface adjacency. We present a refined word-group categorisation with detailed rules and examples, a linguistically grounded prompting framework for Indic word grouping developed with language experts for Hindi language. We also benchmark gemma4:31b-cloud on this task. On Hindi, the model achieves a precision of 0.93 and a recall of 0.90 over all groups, and 0.83 precision and 0.89 recall on multiword groups, suggesting that LLMs can produce high-quality word groupings that need only modest expert correction.",
-      "authors": "Karthika Nhayakkat, Shubhangi Agarwal, Chaitali Dangarikar et al.",
-      "published": "2026-12-12T16:23:52Z",
+      "id": "2612.23474v1",
+      "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+      "summary": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+      "authors": "Amir Behbahanian, Kyungjin Moon",
+      "published": "2026-12-15T00:04:37Z",
       "categories": [
-        "cs.CL"
+        "cs.SE",
+        "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.20097v1",
-      "score": 24
+      "url": "https://arxiv.org/abs/2612.23474v1",
+      "score": 19
     },
     {
-      "id": "2612.20290v1",
-      "title": "Learning Dissipative Particle Dynamics without gradient descent",
-      "summary": "Coarse-graining replaces groups of particles with single effective ones, making time and length scales accessible that fine-grained molecular dynamics simulations cannot reach. The effective interaction, however, is no longer conservative: modeling it requires a dissipative force and an associated random force by the fluctuation-dissipation relation. Machine-learned force fields that integrate physical laws offer great promise compared to pure black-box approaches in physically consistent modeling. Optimizing network parameters using iterative gradient descent algorithms (e.g., Adam) is, however, often computationally expensive and can lead to slow convergence. In this contribution, we build the dissipative DPD structure into a random feature graph network instead: the force is pairwise, acts along the line joining the two particles by construction, and splits into a conservative and a dissipative term. The hidden weights of the graph network are sampled at random from a data-dependent distribution, instead of using iterative optimization with gradient descent. This allows us to use a single linear system solve to train the final layer weights. We evaluate our framework on coarse-grained data generated with LAMMPS and report that training the same architecture with gradient descent is 3.9x worse on accuracy while being 630x slower. We further evaluate our method and report that it can reproduce the physics of the reference: its temperature, equilibrium structure, and short-time dynamics.",
-      "authors": "Maissa Nouicer, Atamert Rahma, Maximilian Gollwitzer et al.",
-      "published": "2026-12-12T22:42:13Z",
+      "id": "2612.23651v1",
+      "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+      "summary": "Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. When the prefix cache is shared across users, however, timing differences caused by cache hits can leak information about one user's query to another. Existing defenses either isolate users, forfeiting cross-user reuse, or rely on heuristics without formal privacy guarantees. We present DP-Prefix, a differentially private admission mechanism for shared prefix caches. DP-Prefix builds on sparse histogram mechanisms to bound the information of any individual query or user being leaked through the shared cache state, providing formal query- or user-level differential privacy guarantees. To improve utility under the noisy and limited signals exposed by the admission mechanism, DP-Prefix introduces several optimizations to prefix-cache management. Compared with isolating queries or users (private but inefficient), DP-Prefix improves cache utilization and reduces time-to-first-token (TTFT) by up to $31.61\\times$, even under a strong privacy setting of $\\varepsilon=1$ and $δ=N^{-1.1}$ for $N$ queries. Compared with unrestricted prefix sharing (efficient but not private), DP-Prefix keeps, on average, 78% of the cache hits that unrestricted sharing achieves on published traces while providing formal privacy guarantees. We further show that even an attacker with exact knowledge of the prefix-cache state cannot infer private information beyond what is permitted by the differential privacy guarantee.",
+      "authors": "Seokjin Hwang, Kiwan Maeng",
+      "published": "2026-12-15T03:22:55Z",
       "categories": [
+        "cs.CR",
         "cs.LG"
       ],
-      "url": "https://arxiv.org/abs/2612.20290v1",
-      "score": 24
+      "url": "https://arxiv.org/abs/2612.23651v1",
+      "score": 18
     },
     {
-      "id": "2612.20062v1",
-      "title": "Agentic Continual Pre-training for Data Science Agents",
-      "summary": "Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the meaning and structure of the data and revise their analyses in response to execution feedback, and are typically developed through supervised fine-tuning (SFT) and reinforcement learning (RL). In this paper, we introduce Agentic Continual Pre-training (Agentic CPT) to train models on data analysis tasks before post-training. We first generate capability cards from analysis code and its input data, and run selected questions from the cards on the same data to collect tool-interaction trajectories. We apply Agentic CPT to Qwen3.5-4B and Qwen3.5-9B. Evaluation on DABStep and CoDA-Bench shows effective improvements over the corresponding models trained without CPT, indicating that data-science agents significantly benefit from learning analysis knowledge and tool interaction through Agentic CPT.",
-      "authors": "Bingnan Xiao, Shupeng Kang, Mingjun Ma et al.",
-      "published": "2026-12-12T15:49:50Z",
+      "id": "2612.23637v1",
+      "title": "End-to-End Condition Monitoring of a VFD-Driven Induction Motor Using Commercial IO-Link Vibration Sensors and a 1D Convolutional Neural Network",
+      "summary": "Automated monitoring of variable-frequency-drive (VFD) induction motors requires moving beyond static alarm thresholds and offline benchmarks. We build and stress-test an operating-regime monitoring pipeline on commercial hardware: an unloaded Baldor-Reliance IDNM3538 three-phase motor with two IO-Link triaxial vibration sensors (Balluff BCM R15E/R16E) and a Balluff Condition Monitoring Toolkit (CMTK) gateway streaming 1 Hz triaxial RMS acceleration over REST and MQTT. Using chronologically held-out test segments across 15 speeds (V1--V15, 5--50 Hz), a supervised 1D-CNN (12,591 parameters) trained on 4-sample sliding windows reaches 95.3% test accuracy (weighted F1 = 0.951) and 95.3% plus-minus 0.9% (population SD) across 5-fold cross-validation on training windows. Replayed at 1 Hz on a Raspberry Pi 5, inference averages 6.61 ms (11.73 ms max), and a 3 s setpoint-disagreement persistence rule suppresses isolated errors, leaving 5 steady-state false alerts (three from the 49/50 Hz overlap). In live MQTT tests on a host laptop, same-day runs achieve 91.25% accuracy on a two-band 8-speed subset (with within-band errors, including V15 predicted as V13) and 80.8% across 3 closely spaced low speeds. However, cross-day random-order validation across all 16 states (V0--V15) drops from 90.3% offline to 53.0% steady-state online (macro F1 = 0.475), exhibiting upward class shifts across V4--V8 and collapse onto V13 across V9--V15 alongside a &gt;30% cross-day X-axis RMS shift on both sensors. These results show real-time edge feasibility for 1 Hz IO-Link telemetry while demonstrating that single-session splits overestimate cross-day stability, motivating multi-day data collection, rigid mounting, and seeded-fault validation.",
+      "authors": "Marisol Gil, Fernando A Suarez, Ramiro Valenzuela et al.",
+      "published": "2026-12-15T03:11:42Z",
       "categories": [
-        "cs.AI",
-        "cs.CL"
+        "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.20062v1",
-      "score": 19
+      "url": "https://arxiv.org/abs/2612.23637v1",
+      "score": 18
     }
   ]
 }
