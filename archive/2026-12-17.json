@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "article": {
+    "id": "2612.27137v1",
+    "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
+    "summary": "Underwater acoustic reconfigurable intelligent surfaces (UARISs) have recently emerged as a promising approach to alleviate the limited coverage, severe attenuation, and low data rates inherent in underwater acoustic systems. While significant progress has been made in UARIS hardware design, the optimal operating impedance range of each reflecting element-critical for achieving efficient acoustic reflection-remains largely unexplored. This tutorial presents a framework for modeling, analyzing, and optimizing UARIS-assisted communication systems. We first discuss the UARIS element and mechanisms to convert between the electrical and acoustic signals. We then present different phase control types. Furthermore, we introduce the equivalent circuit model, reflection coefficient, amplification factor, and power consumption of the element. We then highlight the noise sources in UARIS-assisted communication, the hardware stability of the UARIS element, acoustic channel models, and deployment considerations. Based on the elements model, we exploit resonance characteristics to identify promising impedance ranges for both SC and MC transmission scenarios. By limiting the impedance search space to high-efficiency regions, the proposed range determination approach maximizes the achievable reflection coefficients and significantly improves the convergence of UARIS optimization algorithms. To demonstrate its effectiveness, we investigate data rate and secrecy rate maximization problems and develop particle swarm optimization-based solutions. Simulation results confirm notable performance improvements of UARIS-assisted systems and validate the proposed impedance range determination strategy in enhancing both optimization efficiency and communication performance. Finally, we outline several challenges and future research directions to aid further investigations into UARIS-assisted underwater networks.",
+    "authors": "Robert Antwi, Omar Maraqa, Ahmed A. Al-Habob et al.",
+    "published": "2026-12-16T18:29:59Z",
+    "categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "url": "https://arxiv.org/abs/2612.27137v1",
+    "score": 26
+  },
+  "alternates": [
+    {
+      "id": "2612.27096v1",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+      "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano et al.",
+      "published": "2026-12-16T18:10:16Z",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.27096v1",
+      "score": 25
+    },
+    {
+      "id": "2612.26905v1",
+      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+      "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-specialization that misses optimizations. We introduce ACES, the first agent system to address this problem through an assumptions as specification paradigm that states user-permitted assumptions explicitly as part of a specialization contract. To support this paradigm, we design an abstract relational assumption model that expresses data properties as machine-checkable predicates, enabling ACES to combine refinement-based verification and witness-guided optimization to prevent over-specialization and mitigate under-specialization. On TPC-H across five frontier LLMs, ACES generates engines that correctly exploit 67.9%-85.8% of assumptions versus at most 26.8% for prior approaches, with 2.1x-5.9x geometric mean speedups over them and up to 23.9x over DuckDB.",
+      "authors": "Chenyang Zhang, Baotong Lu, Ruize Tang et al.",
+      "published": "2026-12-16T16:30:46Z",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2612.26905v1",
+      "score": 25
+    },
+    {
+      "id": "2612.27039v1",
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
+      "authors": "Abhishek Tyagi, Bharadwaj Veeravalli, Xuanyao Fong",
+      "published": "2026-12-16T17:44:31Z",
+      "categories": [
+        "cs.AR",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.27039v1",
+      "score": 22
+    },
+    {
+      "id": "2612.26961v1",
+      "title": "Agent-Driven Optimization for Semantic Query Plans",
+      "summary": "Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average $1.12\\times$ quality improvement, and, averaged over the remaining queries, $3.79\\times$ lower cost than a MOAR plan with similar quality. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred $6.05\\times$ and $2.89\\times$ lower optimization cost and latency.",
+      "authors": "Joy Ren, Matthew Russo, Michael Cafarella et al.",
+      "published": "2026-12-16T17:00:33Z",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.26961v1",
+      "score": 22
+    }
+  ]
+}

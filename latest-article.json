@@ -1,70 +1,73 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "article": {
-    "id": "2612.24852v1",
-    "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
-    "summary": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient data exchange across heterogeneous medical devices. A series of virtual simulations replicating real-world healthcare scenarios were conducted to evaluate system performance, measuring key indicators such as latency, data retrieval efficiency, and scalability under stress conditions. Results demonstrate the platform's ability to support real-time monitoring with low latency and high reliability; however, performance degradation was observed under extreme workloads, indicating the need for further optimization. Future work will focus on enhancing scalability, integrating AI-driven predictive analytics, and deploying the platform in assisted living environments to validate its long-term usability and clinical impact. Keywords-FIWARE, Internet of Robotic Things (IoRT), remote monitoring, real-time systems, telemedicine, neurodegenerative diseases.",
-    "authors": "Ivana Ragusa, Pasquale Vitale, Lorenzo Rettori et al.",
-    "published": "2026-12-15T16:42:57Z",
+    "id": "2612.27137v1",
+    "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
+    "summary": "Underwater acoustic reconfigurable intelligent surfaces (UARISs) have recently emerged as a promising approach to alleviate the limited coverage, severe attenuation, and low data rates inherent in underwater acoustic systems. While significant progress has been made in UARIS hardware design, the optimal operating impedance range of each reflecting element-critical for achieving efficient acoustic reflection-remains largely unexplored. This tutorial presents a framework for modeling, analyzing, and optimizing UARIS-assisted communication systems. We first discuss the UARIS element and mechanisms to convert between the electrical and acoustic signals. We then present different phase control types. Furthermore, we introduce the equivalent circuit model, reflection coefficient, amplification factor, and power consumption of the element. We then highlight the noise sources in UARIS-assisted communication, the hardware stability of the UARIS element, acoustic channel models, and deployment considerations. Based on the elements model, we exploit resonance characteristics to identify promising impedance ranges for both SC and MC transmission scenarios. By limiting the impedance search space to high-efficiency regions, the proposed range determination approach maximizes the achievable reflection coefficients and significantly improves the convergence of UARIS optimization algorithms. To demonstrate its effectiveness, we investigate data rate and secrecy rate maximization problems and develop particle swarm optimization-based solutions. Simulation results confirm notable performance improvements of UARIS-assisted systems and validate the proposed impedance range determination strategy in enhancing both optimization efficiency and communication performance. Finally, we outline several challenges and future research directions to aid further investigations into UARIS-assisted underwater networks.",
+    "authors": "Robert Antwi, Omar Maraqa, Ahmed A. Al-Habob et al.",
+    "published": "2026-12-16T18:29:59Z",
     "categories": [
-      "cs.RO",
-      "cs.AI",
-      "cs.SE",
-      "eess.SY"
+      "cs.IT",
+      "eess.SP"
     ],
-    "url": "https://arxiv.org/abs/2612.24852v1",
-    "score": 31
+    "url": "https://arxiv.org/abs/2612.27137v1",
+    "score": 26
   },
   "alternates": [
     {
-      "id": "2612.24593v1",
-      "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
-      "summary": "As artificial intelligence agents become embedded in social and organisational infrastructure, understanding how their collective behaviour emerges and whether cooperation can be sustained amid complex interactions becomes increasingly important. Human societies develop cooperative norms and behaviours through social learning, sanctioning, and communication. Building on that, we develop a theory-driven pipeline that combines an agent-based model (ABM) grounded in cultural evolutionary theory and organisational studies and LLM simulations to test how these mechanisms shape collective outcomes among artificial agents. In a common-pool resource game, ABMs identify ecological conditions that favor cooperation, while LLM simulations show that social learning and collective norm formation can support cooperation, providing mechanistic explanations for agents' normative beliefs and group behaviours beyond default behavioural tendencies of different models. We then apply the pipeline to a job-market signaling game, asking how social learning shapes technological competition. We find that LLM agents adapt their market-dependent strategies, and social learning facilitates this adaptation, although its effects diverge from ABMs in some LLMs. These experiments demonstrate how theory-driven ABMs can guide experimental design and interpretation of emergent LLM behaviours. Our findings also suggest social learning and norm formation as mechanisms for cooperative artificial societies.",
-      "authors": "Qiankun Zhong, Hiromu Yakura, Prateek Gupta et al.",
-      "published": "2026-12-15T14:46:35Z",
+      "id": "2612.27096v1",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+      "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano et al.",
+      "published": "2026-12-16T18:10:16Z",
       "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.27096v1",
+      "score": 25
+    },
+    {
+      "id": "2612.26905v1",
+      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+      "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-specialization that misses optimizations. We introduce ACES, the first agent system to address this problem through an assumptions as specification paradigm that states user-permitted assumptions explicitly as part of a specialization contract. To support this paradigm, we design an abstract relational assumption model that expresses data properties as machine-checkable predicates, enabling ACES to combine refinement-based verification and witness-guided optimization to prevent over-specialization and mitigate under-specialization. On TPC-H across five frontier LLMs, ACES generates engines that correctly exploit 67.9%-85.8% of assumptions versus at most 26.8% for prior approaches, with 2.1x-5.9x geometric mean speedups over them and up to 23.9x over DuckDB.",
+      "authors": "Chenyang Zhang, Baotong Lu, Ruize Tang et al.",
+      "published": "2026-12-16T16:30:46Z",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
         "cs.MA",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2612.26905v1",
+      "score": 25
+    },
+    {
+      "id": "2612.27039v1",
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
+      "authors": "Abhishek Tyagi, Bharadwaj Veeravalli, Xuanyao Fong",
+      "published": "2026-12-16T17:44:31Z",
+      "categories": [
+        "cs.AR",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.27039v1",
+      "score": 22
+    },
+    {
+      "id": "2612.26961v1",
+      "title": "Agent-Driven Optimization for Semantic Query Plans",
+      "summary": "Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average $1.12\\times$ quality improvement, and, averaged over the remaining queries, $3.79\\times$ lower cost than a MOAR plan with similar quality. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred $6.05\\times$ and $2.89\\times$ lower optimization cost and latency.",
+      "authors": "Joy Ren, Matthew Russo, Michael Cafarella et al.",
+      "published": "2026-12-16T17:00:33Z",
+      "categories": [
+        "cs.DB",
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.24593v1",
-      "score": 28
-    },
-    {
-      "id": "2612.24808v1",
-      "title": "TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems",
-      "summary": "Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is common. Existing approaches for modeling and analyzing these systems target narrow classes of properties, give approximate rather than sound guarantees, or do not scale to realistic systems. We present TOPSPIN, a probabilistic, asynchronous choreographic language for modeling and analyzing networked protocols. Channel distributions, which can be derived from measurements or models, describe the latency and other properties of the channels between participants. We develop an analysis pipeline that extracts relevant behavior as a probabilistic term, from which we compute a full distribution describing the system's behavior using one of three probabilistic inference backends: exact inference, Monte Carlo sampling, and an abstract interpreter. We evaluate TOPSPIN on benchmarks from prior work, case studies from the distributed systems literature, and two hidden communication systems. Our results suggest that TOPSPIN is capable of checking important performance properties for many practical distributed systems.",
-      "authors": "Steven Baldasty, Ernest Hyun, Quinn Grier et al.",
-      "published": "2026-12-15T16:27:37Z",
-      "categories": [
-        "cs.PL",
-        "cs.DC"
-      ],
-      "url": "https://arxiv.org/abs/2612.24808v1",
-      "score": 27
-    },
-    {
-      "id": "2612.24805v1",
-      "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
-      "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
-      "authors": "Junhao Wei, Yifu Zhao, Haochen Li et al.",
-      "published": "2026-12-15T16:24:27Z",
-      "categories": [
-        "cs.GT"
-      ],
-      "url": "https://arxiv.org/abs/2612.24805v1",
-      "score": 26
-    },
-    {
-      "id": "2612.25117v1",
-      "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
-      "summary": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
-      "authors": "Taoyuan Yu, Kui Wang, Jian Zhong et al.",
-      "published": "2026-12-15T18:52:45Z",
-      "categories": [
-        "eess.SY"
-      ],
-      "url": "https://arxiv.org/abs/2612.25117v1",
-      "score": 25
+      "url": "https://arxiv.org/abs/2612.26961v1",
+      "score": 22
     }
   ]
 }

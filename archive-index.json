@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T17:44:41.171Z",
+  "lastUpdated": "2026-12-17T13:56:11.206Z",
   "articles": [
+    {
+      "date": "2026-12-17",
+      "article": {
+        "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
+        "authors": "Robert Antwi, Omar Maraqa, Ahmed A. Al-Habob et al.",
+        "published": "2026-12-16T18:29:59Z",
+        "url": "https://arxiv.org/abs/2612.27137v1"
+      }
+    },
     {
       "date": "2026-12-16",
       "article": {
