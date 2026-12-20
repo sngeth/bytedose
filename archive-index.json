@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-19T12:54:37.625Z",
+  "lastUpdated": "2026-12-20T12:59:38.930Z",
   "articles": [
+    {
+      "date": "2026-12-20",
+      "article": {
+        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+        "authors": "Qingle Liu, Chunyu Liu, Wenyi Li et al.",
+        "published": "2026-12-17T18:58:00Z",
+        "url": "https://arxiv.org/abs/2612.29424v1"
+      }
+    },
     {
       "date": "2026-12-19",
       "article": {
