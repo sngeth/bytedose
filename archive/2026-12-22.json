@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "article": {
+    "id": "2612.35451v1",
+    "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+    "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .",
+    "authors": "Eric Qu, Tobias Kreiman, Kelvin Lee et al.",
+    "published": "2026-12-21T18:44:42Z",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph",
+      "q-bio.BM"
+    ],
+    "url": "https://arxiv.org/abs/2612.35451v1",
+    "score": 29
+  },
+  "alternates": [
+    {
+      "id": "2612.35488v1",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.",
+      "authors": "Ming Chen, Chengrui Gao, Rong-Xi Tan et al.",
+      "published": "2026-12-21T18:53:11Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "score": 25
+    },
+    {
+      "id": "2612.35246v1",
+      "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+      "summary": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool routing, adaptive task planning, and structured evidence management to translate natural language instructions into executable EDA operations. By combining the reasoning capabilities of LLMs with deterministic circuit analysis and synthesis tools, our framework supports structural queries, formal verification, and logic optimization while maintaining design consistency across interactions. Experimental results on 67 test cases comprising 458 natural language instructions demonstrate that our agent achieves prompt-level success rates of 82.97\\% and 93.67\\% using GPT-4o-mini and Claude Haiku 4.5, respectively, highlighting the potential of tool-augmented LLM agents for automated netlist analysis and manipulation.",
+      "authors": "Yonghao Wang, Zebang Zhou, Yutao Wang et al.",
+      "published": "2026-12-21T17:15:12Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.35246v1",
+      "score": 24
+    },
+    {
+      "id": "2612.35501v1",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attention heads and feed-forward neurons, while edges represent their forward interactions. We begin by testing whether these computation graphs contain sufficient information to distinguish behavioral classes without access to the original input text. Across three datasets and multiple transformer backbones, our graph-based classifiers achieve strong performance. Importantly, the graph representation and GNN classifier enable us to analyze the structure underlying these predictions via GNN explainability techniques. Specifically, we extract sample-level explanation subgraphs, mine recurring class-discriminative motifs from these subgraphs, and convert these motifs into interpretable logical rules. Our results show that transformer component interactions contain structured behavioral information that can be represented as graphs and translated into compact and interpretable symbolic rules over Transformer components.",
+      "authors": "Homaira Huda Shomee, Dong Cao, Sourav Medya",
+      "published": "2026-12-21T18:56:08Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.35501v1",
+      "score": 23
+    },
+    {
+      "id": "2612.35431v1",
+      "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+      "summary": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging.",
+      "authors": "Angan Mukherjee, Victor M. Zavala",
+      "published": "2026-12-21T18:33:52Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "eess.SY",
+        "math.OC"
+      ],
+      "url": "https://arxiv.org/abs/2612.35431v1",
+      "score": 23
+    }
+  ]
+}

@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-21T16:31:46.515Z",
+  "lastUpdated": "2026-12-22T14:45:23.015Z",
   "articles": [
+    {
+      "date": "2026-12-22",
+      "article": {
+        "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+        "authors": "Eric Qu, Tobias Kreiman, Kelvin Lee et al.",
+        "published": "2026-12-21T18:44:42Z",
+        "url": "https://arxiv.org/abs/2612.35451v1"
+      }
+    },
     {
       "date": "2026-12-21",
       "article": {
