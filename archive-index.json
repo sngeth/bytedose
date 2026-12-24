@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-23T14:36:07.668Z",
+  "lastUpdated": "2026-12-24T14:35:57.377Z",
   "articles": [
+    {
+      "date": "2026-12-24",
+      "article": {
+        "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+        "authors": "Zhengxuan Wei, Hanzhuo Huang, Xinghui Li et al.",
+        "published": "2026-12-23T17:47:33Z",
+        "url": "https://arxiv.org/abs/2612.39604v1"
+      }
+    },
     {
       "date": "2026-12-23",
       "article": {
