@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-28T17:27:04.999Z",
+  "lastUpdated": "2026-12-29T15:34:34.236Z",
   "articles": [
+    {
+      "date": "2026-12-29",
+      "article": {
+        "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+        "authors": "Azizjon Kobilov, Peizhuo Yu, Jianglin Lan",
+        "published": "2026-12-28T17:59:54Z",
+        "url": "https://arxiv.org/abs/2612.45266v1"
+      }
+    },
     {
       "date": "2026-12-28",
       "article": {
