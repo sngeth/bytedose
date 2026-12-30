@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-29T15:34:34.236Z",
+  "lastUpdated": "2026-12-30T14:50:50.131Z",
   "articles": [
+    {
+      "date": "2026-12-30",
+      "article": {
+        "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+        "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang et al.",
+        "published": "2026-12-29T18:44:12Z",
+        "url": "https://arxiv.org/abs/2612.47147v1"
+      }
+    },
     {
       "date": "2026-12-29",
       "article": {
