@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T14:50:50.131Z",
+  "lastUpdated": "2026-12-31T15:01:05.258Z",
   "articles": [
+    {
+      "date": "2026-12-31",
+      "article": {
+        "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+        "authors": "Anikait Singh, Chelsea Finn, Aviral Kumar et al.",
+        "published": "2026-12-30T18:41:28Z",
+        "url": "https://arxiv.org/abs/2612.49083v1"
+      }
+    },
     {
       "date": "2026-12-30",
       "article": {
