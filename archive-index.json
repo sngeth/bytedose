@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-31T15:01:05.258Z",
+  "lastUpdated": "2027-01-01T15:31:12.129Z",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "article": {
+        "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+        "authors": "Hrishikesh Haritas, Meghna Rai",
+        "published": "2026-12-31T17:50:20Z",
+        "url": "https://arxiv.org/abs/2612.50993v1"
+      }
+    },
     {
       "date": "2026-12-31",
       "article": {
